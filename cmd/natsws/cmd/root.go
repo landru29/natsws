@@ -13,4 +13,5 @@ It subscribes to NATS subjects (foo, bar) and broadcasts messages to connected W
 
 func init() {
 	RootCmd.AddCommand(serveCmd)
+	RootCmd.AddCommand(publishCmd)
 }
