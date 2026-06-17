@@ -1,0 +1,29 @@
+# Binaires et fichiers générés
+/static/
+dist/
+.env.local
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Go
+*.exe
+*.dll
+*.so
+*.dylib
+.go/
+bin/
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Fichiers temporaires
+*.tmp

@@ -1,0 +1,21 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      NATS_URI: nats://nats:4222
+    command: sleep infinity
+    volumes:
+      - type: bind
+        source: ..
+        target: /app
+    
+
+  nats:
+    image: nats:latest
+    ports:
+      - "4222:4222"
+      - "8222:8222"
